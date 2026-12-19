@@ -1,10 +1,12 @@
 {
   "schema": 1,
   "submissionId": "851B530B",
-  "name": "Venom (Symbiote)",
+  "name": "All-New Venom",
   "series": "Marvel",
   "edition": "1",
   "adult": false,
-  "art": "marvel/edition-1/venom-symbiote-851b530b.jpg",
-  "createdAt": 1791047538473
+  "art": "marvel/edition-1/all-new-venom-851b530b.jpg",
+  "createdAt": 1791047538473,
+  "editedAt": 1797718500502,
+  "editRevision": 1
 }

@@ -1,10 +1,12 @@
 {
   "schema": 1,
   "submissionId": "ADAC4F9F",
-  "name": "Wizarmon",
+  "name": "Wizardmon",
   "series": "Digimon",
   "edition": "1",
   "adult": false,
-  "art": "digimon/edition-1/wizarmon-adac4f9f.png",
-  "createdAt": 1793215074094
+  "art": "digimon/edition-1/wizardmon-adac4f9f.png",
+  "createdAt": 1793215074094,
+  "editedAt": 1797718529041,
+  "editRevision": 1
 }

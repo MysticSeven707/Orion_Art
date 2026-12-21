@@ -1,10 +1,12 @@
 {
   "schema": 1,
   "submissionId": "EA46EA43",
-  "name": "Ama Lee",
+  "name": "AmaLee",
   "series": "Vtuber",
   "edition": "1",
   "adult": false,
-  "art": "vtuber/edition-1/ama-lee-ea46ea43.png",
-  "createdAt": 1797742337245
+  "art": "vtuber/edition-1/amalee-ea46ea43.png",
+  "createdAt": 1797742337245,
+  "editedAt": 1797849218543,
+  "editRevision": 1
 }

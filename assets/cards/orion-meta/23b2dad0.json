@@ -6,5 +6,7 @@
   "edition": "1",
   "adult": false,
   "art": "winx-club/edition-1/dark-bloom-23b2dad0.png",
-  "createdAt": 1793218282807
+  "createdAt": 1793218282807,
+  "editedAt": 1797928760154,
+  "editRevision": 1
 }

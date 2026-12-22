@@ -6,5 +6,7 @@
   "edition": "1",
   "adult": false,
   "art": "cyberpunk-edgerunners/edition-1/lucy-b56d74a5.png",
-  "createdAt": 1797783326970
+  "createdAt": 1797783326970,
+  "editedAt": 1797900570705,
+  "editRevision": 1
 }

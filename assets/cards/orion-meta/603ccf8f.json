@@ -1,10 +1,12 @@
 {
   "schema": 1,
   "submissionId": "603CCF8F",
-  "name": "Andiramon",
+  "name": "Andiramon (Deva)",
   "series": "Digimon",
   "edition": "1",
   "adult": false,
-  "art": "digimon/edition-1/andiramon-603ccf8f.png",
-  "createdAt": 1793214926121
+  "art": "digimon/edition-1/andiramon-deva-603ccf8f.png",
+  "createdAt": 1793214926121,
+  "editedAt": 1798016480414,
+  "editRevision": 1
 }

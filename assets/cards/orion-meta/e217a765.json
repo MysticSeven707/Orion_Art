@@ -1,10 +1,12 @@
 {
   "schema": 1,
   "submissionId": "E217A765",
-  "name": "Metalgreymon",
+  "name": "MetalGreymon (Virus)",
   "series": "Digimon",
   "edition": "1",
   "adult": false,
-  "art": "digimon/edition-1/metalgreymon-e217a765.png",
-  "createdAt": 1793214926121
+  "art": "digimon/edition-1/metalgreymon-virus-e217a765.png",
+  "createdAt": 1793214926121,
+  "editedAt": 1798016466861,
+  "editRevision": 1
 }

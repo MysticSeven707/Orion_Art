@@ -1,10 +1,12 @@
 {
   "schema": 1,
   "submissionId": "440ECB68",
-  "name": "Souta Hori",
+  "name": "Yuriko Hori",
   "series": "Horimiya",
   "edition": "1",
   "adult": false,
-  "art": "horimiya/edition-1/souta-hori-440ecb68.jpg",
-  "createdAt": 1797765454911
+  "art": "horimiya/edition-1/yuriko-hori-440ecb68.jpg",
+  "createdAt": 1797765454911,
+  "editedAt": 1798119509073,
+  "editRevision": 1
 }

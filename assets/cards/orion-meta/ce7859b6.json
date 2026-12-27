@@ -1,10 +1,12 @@
 {
   "schema": 1,
   "submissionId": "CE7859B6",
-  "name": "Benevolent River Spirit",
+  "name": "The Painted Lady",
   "series": "Avatar: The Last Airbender Series",
   "edition": "1",
   "adult": false,
-  "art": "avatar-the-last-airbender-series/edition-1/benevolent-river-spirit-ce7859b6.png",
-  "createdAt": 1798025531365
+  "art": "avatar-the-last-airbender-series/edition-1/the-painted-lady-ce7859b6.png",
+  "createdAt": 1798025531365,
+  "editedAt": 1798411588874,
+  "editRevision": 1
 }

@@ -6,5 +6,7 @@
   "edition": "1",
   "adult": false,
   "art": "naruto/edition-1/minato-namikaze-3c974caa.png",
-  "createdAt": 1792654998203
+  "createdAt": 1792654998203,
+  "editedAt": 1798644621248,
+  "editRevision": 1
 }

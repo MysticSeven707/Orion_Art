@@ -1,0 +1,12 @@
+{
+  "schema": 1,
+  "submissionId": "CAA5028C",
+  "name": "Koromon",
+  "series": "Digimon",
+  "edition": "1",
+  "adult": false,
+  "art": "digimon/edition-1/koromon-caa5028c.png",
+  "createdAt": 1798734362332,
+  "editedAt": 1798735612447,
+  "editRevision": 1
+}

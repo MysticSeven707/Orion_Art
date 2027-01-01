@@ -6,5 +6,7 @@
   "edition": "1",
   "adult": false,
   "art": "digimon/edition-1/mistymon-a29ffe86.png",
-  "createdAt": 1798734317950
+  "createdAt": 1798734317950,
+  "editedAt": 1798766751122,
+  "editRevision": 1
 }

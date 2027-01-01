@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "submissionId": "BE0B7479",
+  "name": "Simulated Morty",
+  "series": "Pocket Mortys",
+  "edition": "1",
+  "adult": false,
+  "art": "pocket-mortys/edition-1/simulated-morty-be0b7479.png",
+  "createdAt": 1798733212170
+}

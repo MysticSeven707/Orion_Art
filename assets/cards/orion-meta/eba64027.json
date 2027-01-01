@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "submissionId": "EBA64027",
+  "name": "Doctor Morty",
+  "series": "Pocket Mortys",
+  "edition": "1",
+  "adult": false,
+  "art": "pocket-mortys/edition-1/doctor-morty-eba64027.png",
+  "createdAt": 1798733297042
+}

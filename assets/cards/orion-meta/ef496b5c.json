@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "submissionId": "EF496B5C",
+  "name": "Rick Morty",
+  "series": "Pocket Mortys",
+  "edition": "1",
+  "adult": false,
+  "art": "pocket-mortys/edition-1/rick-morty-ef496b5c.png",
+  "createdAt": 1798733350361
+}

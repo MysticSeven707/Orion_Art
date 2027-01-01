@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "submissionId": "2BAD1BB3",
+  "name": "Mini Morty",
+  "series": "Pocket Mortys",
+  "edition": "1",
+  "adult": false,
+  "art": "pocket-mortys/edition-1/mini-morty-2bad1bb3.png",
+  "createdAt": 1798733389264
+}

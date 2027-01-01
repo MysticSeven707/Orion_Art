@@ -1,10 +1,12 @@
 {
   "schema": 1,
   "submissionId": "0246BB61",
-  "name": "Sue Storm",
+  "name": "Storm",
   "series": "Marvel",
   "edition": "1",
   "adult": false,
-  "art": "marvel/edition-1/sue-storm-0246bb61.webp",
-  "createdAt": 1793941548685
+  "art": "marvel/edition-1/storm-0246bb61.webp",
+  "createdAt": 1793941548685,
+  "editedAt": 1798814272339,
+  "editRevision": 1
 }
